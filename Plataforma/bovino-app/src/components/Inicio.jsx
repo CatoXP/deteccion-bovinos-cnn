@@ -31,7 +31,7 @@ const Inicio = () => {
             </div>
             <div className="stat-info">
               <h3 className="stat-value">100</h3>
-              <p className="stat-label">Bovinos monitoreados</p>
+              <p className="stat-label">Bovinos de ejemplo en la demo</p>
             </div>
           </div>
           
@@ -41,7 +41,7 @@ const Inicio = () => {
             </div>
             <div className="stat-info">
               <h3 className="stat-value">92.87%</h3>
-              <p className="stat-label">Precisión del modelo</p>
+              <p className="stat-label">Exactitud con datos simulados</p>
             </div>
           </div>
           
